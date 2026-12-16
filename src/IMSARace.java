@@ -7,7 +7,7 @@ public class IMSARace {
    private static int objectcount = 0;
    
    //constructors
-   public void IMSARace() {
+   public  IMSARace() {
       this.raceName = "Motul Petit Le Mans";
       this.amountOfTeams = 54;
       this.finished = true;
@@ -15,7 +15,7 @@ public class IMSARace {
       objectcount++;
    }
    
-   public void IMSARace(String raceName, int amountOfTeams, boolean finished, double raceTime) {
+   public  IMSARace(String raceName, int amountOfTeams, boolean finished, double raceTime) {
       this.raceName = raceName;
       this.amountOfTeams = amountOfTeams;
       this.finished = finished;
@@ -23,7 +23,7 @@ public class IMSARace {
       objectcount++;
    }
    
-   public void IMSARace(String raceName, int amountOfTeams) {
+   public  IMSARace(String raceName, int amountOfTeams) {
       this.raceName = raceName;
       this.amountOfTeams = amountOfTeams;
       objectcount++;
